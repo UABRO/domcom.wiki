@@ -1,5 +1,3 @@
-# Create new component
-
 ```js
 
 DC.create({
